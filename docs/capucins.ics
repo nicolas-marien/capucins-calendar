@@ -9,18 +9,6 @@ X-WR-CALDESC:Événements du week-end sur la Place des Machines\, Ateliers
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:marche-du-monde-2026@capucins-calendar
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261123
-SUMMARY:[Visites & Découverte] Marché du Monde 2026
-LOCATION:Place des Machines\, Ateliers des Capucins\, Brest
-URL:https://www.ateliersdescapucins.fr/fr/programmation/marche-du-monde-202
- 6
-DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/marche-du-m
- onde-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:festival-du-livre-de-brest@capucins-calendar
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261128
@@ -31,5 +19,17 @@ URL:https://www.ateliersdescapucins.fr/fr/programmation/festival-du-livre-d
  e-brest
 DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/festival-du
  -livre-de-brest
+END:VEVENT
+BEGIN:VEVENT
+UID:village-forum-des-metiers-et-de-lorientation-des-mfr@capucins-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:[Salon] Village forum des métiers et de l’orientation des MFR
+LOCATION:Place des Machines\, Ateliers des Capucins\, Brest
+URL:https://www.ateliersdescapucins.fr/fr/programmation/village-forum-des-m
+ etiers-et-de-lorientation-des-mfr
+DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/village-for
+ um-des-metiers-et-de-lorientation-des-mfr
 END:VEVENT
 END:VCALENDAR
