@@ -9,18 +9,6 @@ X-WR-CALDESC:Événements du week-end sur la Place des Machines\, Ateliers
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:festival-du-livre-de-brest@capucins-calendar
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-SUMMARY:[Salon] Festival du Livre de Brest
-LOCATION:Les Ateliers des Capucins\, Brest
-URL:https://www.ateliersdescapucins.fr/fr/programmation/festival-du-livre-d
- e-brest
-DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/festival-du
- -livre-de-brest
-END:VEVENT
-BEGIN:VEVENT
 UID:village-forum-des-metiers-et-de-lorientation-des-mfr@capucins-calendar
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261205
@@ -31,5 +19,16 @@ URL:https://www.ateliersdescapucins.fr/fr/programmation/village-forum-des-m
  etiers-et-de-lorientation-des-mfr
 DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/village-for
  um-des-metiers-et-de-lorientation-des-mfr
+END:VEVENT
+BEGIN:VEVENT
+UID:zumbathon-2026@capucins-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:[Sport] Zumbathon 2026
+LOCATION:Place des Machines\, Ateliers des Capucins\, Brest
+URL:https://www.ateliersdescapucins.fr/fr/programmation/zumbathon-2026
+DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/zumbathon-2
+ 026
 END:VEVENT
 END:VCALENDAR
