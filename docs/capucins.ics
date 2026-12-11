@@ -9,26 +9,53 @@ X-WR-CALDESC:Événements du week-end sur la Place des Machines\, Ateliers
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:village-forum-des-metiers-et-de-lorientation-des-mfr@capucins-calendar
+UID:bal-no-border-2026@capucins-calendar
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:[Salon] Village forum des métiers et de l’orientation des MFR
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:[Musique & danse] BAL NO BORDER 2026
 LOCATION:Place des Machines\, Ateliers des Capucins\, Brest
-URL:https://www.ateliersdescapucins.fr/fr/programmation/village-forum-des-m
- etiers-et-de-lorientation-des-mfr
-DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/village-for
- um-des-metiers-et-de-lorientation-des-mfr
+URL:https://www.ateliersdescapucins.fr/fr/programmation/bal-no-border-2026
+DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/bal-no-bord
+ er-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:zumbathon-2026@capucins-calendar
+UID:visite-les-ateliers-des-capucins-une-balade-au-coeur-de-noel-0@capucins
+ -calendar
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:[Sport] Zumbathon 2026
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[Visites & Découverte] (VISITE) Les Ateliers des Capucins : une ba
+ lade au cœur de Noël
+LOCATION:Les Ateliers des Capucins\, Brest
+URL:https://www.ateliersdescapucins.fr/fr/programmation/visite-les-ateliers
+ -des-capucins-une-balade-au-coeur-de-noel-0
+DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/visite-les-
+ ateliers-des-capucins-une-balade-au-coeur-de-noel-0
+END:VEVENT
+BEGIN:VEVENT
+UID:visite-les-ateliers-des-capucins-une-balade-au-coeur-de-noel-2@capucins
+ -calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:[Visites & Découverte] (VISITE) Les Ateliers des Capucins : une ba
+ lade au cœur de Noël
+LOCATION:Les Ateliers des Capucins\, Brest
+URL:https://www.ateliersdescapucins.fr/fr/programmation/visite-les-ateliers
+ -des-capucins-une-balade-au-coeur-de-noel-2
+DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/visite-les-
+ ateliers-des-capucins-une-balade-au-coeur-de-noel-2
+END:VEVENT
+BEGIN:VEVENT
+UID:voyage-en-asie-2027@capucins-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:[Visites & Découverte] Voyage en Asie 2027
 LOCATION:Place des Machines\, Ateliers des Capucins\, Brest
-URL:https://www.ateliersdescapucins.fr/fr/programmation/zumbathon-2026
-DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/zumbathon-2
- 026
+URL:https://www.ateliersdescapucins.fr/fr/programmation/voyage-en-asie-2027
+DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/voyage-en-a
+ sie-2027
 END:VEVENT
 END:VCALENDAR
