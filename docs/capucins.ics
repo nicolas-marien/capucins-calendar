@@ -9,15 +9,29 @@ X-WR-CALDESC:Événements du week-end sur la Place des Machines\, Ateliers
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:bal-no-border-2026@capucins-calendar
+UID:atelier-creation-de-badges-serigraphie@capucins-calendar
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:[Musique & danse] BAL NO BORDER 2026
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[Atelier - Workshop] Atelier création de badges & sérigraphie
 LOCATION:Place des Machines\, Ateliers des Capucins\, Brest
-URL:https://www.ateliersdescapucins.fr/fr/programmation/bal-no-border-2026
-DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/bal-no-bord
- er-2026
+URL:https://www.ateliersdescapucins.fr/fr/programmation/atelier-creation-de
+ -badges-serigraphie
+DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/atelier-cre
+ ation-de-badges-serigraphie
+END:VEVENT
+BEGIN:VEVENT
+UID:seance-decoute-earth-timeline-la-bande-son-de-gaia@capucins-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:[Visites & Découverte] Séance d’écoute "Earth Timeline\, la ba
+ nde son de Gaïa"
+LOCATION:Place des Machines\, Ateliers des Capucins\, Brest
+URL:https://www.ateliersdescapucins.fr/fr/programmation/seance-decoute-eart
+ h-timeline-la-bande-son-de-gaia
+DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/seance-deco
+ ute-earth-timeline-la-bande-son-de-gaia
 END:VEVENT
 BEGIN:VEVENT
 UID:visite-les-ateliers-des-capucins-une-balade-au-coeur-de-noel-0@capucins
@@ -34,6 +48,44 @@ DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/visite-les-
  ateliers-des-capucins-une-balade-au-coeur-de-noel-0
 END:VEVENT
 BEGIN:VEVENT
+UID:chorale-nebuleuse-ex-momento@capucins-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:[Musique & danse] Chorale Nébuleuse - Ex momento
+LOCATION:Place des Machines\, Ateliers des Capucins\, Brest
+URL:https://www.ateliersdescapucins.fr/fr/programmation/chorale-nebuleuse-e
+ x-momento
+DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/chorale-neb
+ uleuse-ex-momento
+END:VEVENT
+BEGIN:VEVENT
+UID:spectacle-fly-me-moon@capucins-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261223
+SUMMARY:[Arts & spectacle] Spectacle "Fly me to the moon"
+LOCATION:Place des Machines\, Ateliers des Capucins\, Brest
+URL:https://www.ateliersdescapucins.fr/fr/programmation/spectacle-fly-me-mo
+ on
+DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/spectacle-f
+ ly-me-moon
+END:VEVENT
+BEGIN:VEVENT
+UID:seance-decoute-de-earth-timeline-la-bande-son-de-gaia-0@capucins-calend
+ ar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261227
+SUMMARY:[Visites & Découverte] Séance d’écoute de "Earth Timeline\, la
+  bande son de Gaïa"
+LOCATION:Place des Machines\, Ateliers des Capucins\, Brest
+URL:https://www.ateliersdescapucins.fr/fr/programmation/seance-decoute-de-e
+ arth-timeline-la-bande-son-de-gaia-0
+DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/seance-deco
+ ute-de-earth-timeline-la-bande-son-de-gaia-0
+END:VEVENT
+BEGIN:VEVENT
 UID:visite-les-ateliers-des-capucins-une-balade-au-coeur-de-noel-2@capucins
  -calendar
 DTSTAMP:20260101T000000Z
@@ -48,6 +100,20 @@ DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/visite-les-
  ateliers-des-capucins-une-balade-au-coeur-de-noel-2
 END:VEVENT
 BEGIN:VEVENT
+UID:seance-decoute-de-earth-timeline-la-bande-son-de-gaia-2@capucins-calend
+ ar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270103
+SUMMARY:[Visites & Découverte] Séance d’écoute de "Earth Timeline\, la
+  bande son de Gaïa"
+LOCATION:Place des Machines\, Ateliers des Capucins\, Brest
+URL:https://www.ateliersdescapucins.fr/fr/programmation/seance-decoute-de-e
+ arth-timeline-la-bande-son-de-gaia-2
+DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/seance-deco
+ ute-de-earth-timeline-la-bande-son-de-gaia-2
+END:VEVENT
+BEGIN:VEVENT
 UID:voyage-en-asie-2027@capucins-calendar
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270213
@@ -57,5 +123,33 @@ LOCATION:Place des Machines\, Ateliers des Capucins\, Brest
 URL:https://www.ateliersdescapucins.fr/fr/programmation/voyage-en-asie-2027
 DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/voyage-en-a
  sie-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:sonnailles-dancefloor-de-la-compagnie-les-nouveaux-anciens@capucins-cal
+ endar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:[Arts & spectacle] "Sonnailles Dancefloor" de la compagnie Les Nouv
+ eaux Anciens
+LOCATION:Place des Machines\, Ateliers des Capucins\, Brest
+URL:https://www.ateliersdescapucins.fr/fr/programmation/sonnailles-danceflo
+ or-de-la-compagnie-les-nouveaux-anciens
+DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/sonnailles-
+ dancefloor-de-la-compagnie-les-nouveaux-anciens
+END:VEVENT
+BEGIN:VEVENT
+UID:sonnailles-dancefloor-de-la-compagnie-les-nouveaux-anciens-0@capucins-c
+ alendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:[Arts & spectacle] "Sonnailles Dancefloor" de la compagnie Les Nouv
+ eaux Anciens
+LOCATION:Place des Machines\, Ateliers des Capucins\, Brest
+URL:https://www.ateliersdescapucins.fr/fr/programmation/sonnailles-danceflo
+ or-de-la-compagnie-les-nouveaux-anciens-0
+DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/sonnailles-
+ dancefloor-de-la-compagnie-les-nouveaux-anciens-0
 END:VEVENT
 END:VCALENDAR
