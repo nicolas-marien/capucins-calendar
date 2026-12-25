@@ -9,69 +9,6 @@ X-WR-CALDESC:Événements du week-end sur la Place des Machines\, Ateliers
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:atelier-creation-de-badges-serigraphie@capucins-calendar
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:[Atelier - Workshop] Atelier création de badges & sérigraphie
-LOCATION:Place des Machines\, Ateliers des Capucins\, Brest
-URL:https://www.ateliersdescapucins.fr/fr/programmation/atelier-creation-de
- -badges-serigraphie
-DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/atelier-cre
- ation-de-badges-serigraphie
-END:VEVENT
-BEGIN:VEVENT
-UID:seance-decoute-earth-timeline-la-bande-son-de-gaia@capucins-calendar
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:[Visites & Découverte] Séance d’écoute "Earth Timeline\, la ba
- nde son de Gaïa"
-LOCATION:Place des Machines\, Ateliers des Capucins\, Brest
-URL:https://www.ateliersdescapucins.fr/fr/programmation/seance-decoute-eart
- h-timeline-la-bande-son-de-gaia
-DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/seance-deco
- ute-earth-timeline-la-bande-son-de-gaia
-END:VEVENT
-BEGIN:VEVENT
-UID:visite-les-ateliers-des-capucins-une-balade-au-coeur-de-noel-0@capucins
- -calendar
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:[Visites & Découverte] (VISITE) Les Ateliers des Capucins : une ba
- lade au cœur de Noël
-LOCATION:Les Ateliers des Capucins\, Brest
-URL:https://www.ateliersdescapucins.fr/fr/programmation/visite-les-ateliers
- -des-capucins-une-balade-au-coeur-de-noel-0
-DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/visite-les-
- ateliers-des-capucins-une-balade-au-coeur-de-noel-0
-END:VEVENT
-BEGIN:VEVENT
-UID:chorale-nebuleuse-ex-momento@capucins-calendar
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:[Musique & danse] Chorale Nébuleuse - Ex momento
-LOCATION:Place des Machines\, Ateliers des Capucins\, Brest
-URL:https://www.ateliersdescapucins.fr/fr/programmation/chorale-nebuleuse-e
- x-momento
-DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/chorale-neb
- uleuse-ex-momento
-END:VEVENT
-BEGIN:VEVENT
-UID:spectacle-fly-me-moon@capucins-calendar
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261223
-SUMMARY:[Arts & spectacle] Spectacle "Fly me to the moon"
-LOCATION:Place des Machines\, Ateliers des Capucins\, Brest
-URL:https://www.ateliersdescapucins.fr/fr/programmation/spectacle-fly-me-mo
- on
-DESCRIPTION:https://www.ateliersdescapucins.fr/fr/programmation/spectacle-f
- ly-me-moon
-END:VEVENT
-BEGIN:VEVENT
 UID:seance-decoute-de-earth-timeline-la-bande-son-de-gaia-0@capucins-calend
  ar
 DTSTAMP:20260101T000000Z
